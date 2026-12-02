@@ -361,3 +361,5 @@ Les mots techniques, dans l'ordre où je les ai appris.
 
 **Victime par ricochet** — Un proche touché à son tour par ce qu'a subi la victime : choc, colère, impuissance. Il a le droit d'être aidé, lui aussi.
 
+
+**Capacité d'un artefact (capability)** — Une autorisation donnée à une page publiée sur claude.ai au moment de sa publication : par exemple `db` pour garder des données partagées dans une base, ou `user` pour savoir qui regarde la page. Sans elle, la page s'affiche mais ne peut pas faire ces choses.
